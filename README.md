@@ -178,6 +178,7 @@ My solutions to kattis problems
 | [3676-smallest-number-with-all-set-bits](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3676-smallest-number-with-all-set-bits) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3830-find-closest-person](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3830-find-closest-person) |
+| [3894-traffic-signal-color](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -193,6 +194,7 @@ My solutions to kattis problems
 | [3336-water-bottles-ii](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3336-water-bottles-ii) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3790-fruits-into-baskets-ii](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3790-fruits-into-baskets-ii) |
+| [3894-traffic-signal-color](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -357,6 +359,7 @@ My solutions to kattis problems
 | [3194-find-words-containing-character](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3194-find-words-containing-character) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/Samuel787/Kattis-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
