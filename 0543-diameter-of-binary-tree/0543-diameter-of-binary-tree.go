@@ -7,23 +7,11 @@
  * }
  */
 
-var maxLength int = 0
+var maxDiameter int
 func diameterOfBinaryTree(root *TreeNode) int {
-    if root == nil {
-        return 0
-    }
-    left := 0
-    right := 0
-    if root.Left != nil {
-        left = getMaxDepth(root.Left)
-    }
-    if root.Right != nil {
-        right = getMaxDepth(root.Right)
-    }
-    curr := left + right 
-    leftMax := diameterOfBinaryTree(root.Left)
-    rightMax := diameterOfBinaryTree(root.Right)
-    return max(curr, leftMax, rightMax) // - 1
+    maxDiameter = 0
+    getMaxDepth(root)
+    return maxDiameter
 }
 
 func getMaxDepth(root *TreeNode) int {
@@ -32,5 +20,6 @@ func getMaxDepth(root *TreeNode) int {
     }
     leftDepth := getMaxDepth(root.Left)
     rightDepth := getMaxDepth(root.Right)
+    maxDiameter = max(maxDiameter, leftDepth + rightDepth)
     return 1 + max(leftDepth, rightDepth)
 }
