@@ -779,4 +779,8 @@ My solutions to kattis problems
 |  |
 | ------- |
 | [0744-network-delay-time](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0744-network-delay-time) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
