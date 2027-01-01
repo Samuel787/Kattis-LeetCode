@@ -5,7 +5,6 @@ func merge(nums1 []int, m int, nums2 []int, n int)  {
         nums1[target] = nums1[i]
         target -= 1
     }
-    // fmt.Println(nums1)
 
     idx1 := n
     idx2 := 0
@@ -25,6 +24,5 @@ func merge(nums1 []int, m int, nums2 []int, n int)  {
             nums1[i] = nums2[idx2]
             idx2 += 1
         }
-        fmt.Printf("%v", nums1)
     }
 }
