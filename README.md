@@ -201,6 +201,7 @@ My solutions to kattis problems
 | [0001-two-sum](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0027-remove-element) |
 | [0041-first-missing-positive](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0046-permutations) |
@@ -414,6 +415,7 @@ My solutions to kattis problems
 | [0011-container-with-most-water](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Samuel787/Kattis-LeetCode/tree/master/0125-valid-palindrome) |
